@@ -1,0 +1,18 @@
+{
+  "name": "pyside6",
+  "version": "1.0.0",
+  "title": "مكتبة pyside6 للغة APL",
+  "description": "واجهات Qt الرسمية. كلمات عربية للغة APL تلف حزمة PySide6.",
+  "entry": "pyside6_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PySide6"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyside6"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyside6"
+}
